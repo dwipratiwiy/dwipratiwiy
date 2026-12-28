@@ -11,12 +11,8 @@ Software Developer | Web Development | Machine Learning. Kendari, Indonesia
 </p>
 
 I'm Dwi Pratiwi Aprilya Wahid, an Informatics Engineering graduate
-from Halu Oleo University based in Kendari, Indonesia.
-
-I enjoy building web applications, developing RESTful APIs, and
-exploring how machine learning can solve real-world problems.
-
-I independently developed and deployed two web applications at
+from Halu Oleo University based in Kendari, Indonesia. I enjoy building web applications, developing RESTful APIs, and
+exploring how machine learning can solve real-world problems. I independently developed and deployed two web applications at
 Statistics Indonesia (BPS), supporting 45 employees and 15 internship
 participants.
 
