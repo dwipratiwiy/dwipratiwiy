@@ -1,68 +1,66 @@
 <h1 align="center">Hi, I'm Dwi 👋</h1>
 
-<h3 align="center">
-Software Developer | Web Development | Machine Learning
-</h3>
+<p align="center">
+  <a href="https://github.com/dwipratiwiy">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Software+Developer;Backend+%26+Web+Development;Machine+Learning+Enthusiast;Always+Learning+New+Things" alt="Typing Animation" />
+  </a>
+</p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=dwipratiwiy&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=dwipratiwiy&label=Profile%20Views&color=8B5CF6&style=flat" alt="Profile Views" />
 </p>
 
 ---
 
-## 👩‍💻 About Me
+<img align="right" alt="Coding" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 
-I'm Dwi Pratiwi Aprilya Wahid, an Informatics Engineering graduate
-from Halu Oleo University based in Kendari, Indonesia.
+### 👩‍💻 About Me
 
-I enjoy building web applications, developing RESTful APIs, and
-exploring how machine learning can solve real-world problems.
+Hi! I'm **Dwi Pratiwi Aprilya Wahid**, an Informatics
+Engineering graduate from Halu Oleo University,
+based in Kendari, Indonesia.
 
-I independently developed and deployed two web applications at
-Statistics Indonesia (BPS), supporting 45 employees and 15 internship
-participants.
+I'm passionate about building web applications,
+developing RESTful APIs, and exploring machine learning.
 
-- 🎓 Informatics Engineering — Halu Oleo University (GPA: 3.99/4.00)
-- 💼 Computer Systems Assistant Intern at Statistics Indonesia (BPS)
-- 🤖 Machine Learning Cohort at Bangkit Academy 2024
-- 🌱 Currently learning software architecture and backend development
-- 💡 Interested in full-stack development and applied machine learning
+- 🎓 Informatics Engineering Graduate
+- 💼 IT Intern at Statistics Indonesia (BPS)
+- 🤖 Bangkit Academy 2024 Graduate
+- 🌱 Currently learning Software Engineering
+- 💡 Interested in Backend & Full-Stack Development
+- 📍 Kendari, Indonesia
+
+<br clear="both">
 
 ---
 
-## 🛠️ Tech Stack
+### 🛠️ Tech Stack
 
-### Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=php,python,js&theme=dark" />
-</p>
-
-### Frontend Development
+#### Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=php,python,js,html,css&theme=dark" />
 </p>
 
-### Backend Development
+#### Frameworks & Libraries
 
 <p>
-  <img src="https://skillicons.dev/icons?i=laravel,fastapi&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=laravel,fastapi,react&theme=dark" />
 </p>
 
-### Databases
+#### Databases
 
 <p>
   <img src="https://skillicons.dev/icons?i=postgres,mysql&theme=dark" />
 </p>
 
-### Tools & Development Environment
+#### Tools & Platforms
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,docker,figma&theme=dark" />
 </p>
 
-### Machine Learning
+#### Machine Learning
 
 <p>
   <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn&theme=dark" />
@@ -70,100 +68,19 @@ participants.
 
 ---
 
-## 🚀 Featured Projects
-
-### SIMPEL — Overtime Management System
-
-A web-based application developed for Statistics Indonesia (BPS)
-to manage overtime requests, approval workflows, and reporting
-for 45 employees.
-
-- Role-Based Access Control (RBAC)
-- Overtime submission and approval workflows
-- Monthly calendar dashboard
-- PDF document generation
-- Employee and team management
-
-**Tech Stack:** PHP, Laravel, JavaScript, Blade, PostgreSQL, Docker
-
-🔒 Internal institutional application
-
----
-
-### Absensi MagangHub — Attendance Management System
-
-A full-stack attendance management application supporting
-15 internship participants at Statistics Indonesia (BPS).
-
-- GPS-based attendance with configurable locations and radii
-- Facial registration and face recognition
-- RESTful API development
-- Attendance history and monitoring
-- Excel report generation
-
-**Tech Stack:** Python, FastAPI, React, JavaScript, PostgreSQL, Docker
-
-🔒 Internal institutional application
-
----
-
-### 🦐 SAKU — Sentra Akuakultur
-
-An AI-powered virtual assistant designed to provide information
-and guidance for vannamei shrimp farmers.
-
-- Natural language processing
-- Intent classification across six categories
-- 95% intent classification accuracy
-- Backend services and structured information retrieval
-
-**Tech Stack:** Python, FastAPI, PostgreSQL, SBERT, IndoBERT, Docker
-
-[View Repository](https://github.com/dwipratiwiy/CHATBOT-SAKU-SKRIPSI)
-
----
-
-### 🥗 NutriCheck
-
-A Bangkit Academy capstone project that helps users identify
-food categories and obtain nutritional information through images.
-
-- Led a six-member capstone project team
-- Image classification using transfer learning
-- MobileNetV2 model development
-- 82% validation accuracy
-
-**Tech Stack:** Python, TensorFlow, CNN, MobileNetV2
-
-[View Repository](https://github.com/dwipratiwiy/NutriCheck_ML)
-
----
-
-## 🎓 Education & Experience
-
-| Organization | Role | Period |
-|---|---|---|
-| Statistics Indonesia (BPS) | Computer Systems Assistant Intern | Aug 2026 – Present |
-| Halu Oleo University | Teaching Assistant – Data Structures | May 2025 – Jul 2025 |
-| Statistics Indonesia (BPS) | Data Processing Intern | Jan 2025 – Feb 2025 |
-| Bangkit Academy | Machine Learning Cohort & Capstone Project Leader | Sep 2024 – Dec 2024 |
-| Halu Oleo University | Bachelor of Informatics Engineering | 2022 – 2026 |
-
----
-
-## 📫 Let's Connect
+### 🌐 Let's Connect
 
 <p align="left">
+  <a href="mailto:dwi.prty3@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
   <a href="https://github.com/dwipratiwiy">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="mailto:dwi.prty3@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
 ---
 
 <p align="center">
-  <i>Always learning, building, and improving.</i>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24&height=100&section=footer"/>
 </p>
