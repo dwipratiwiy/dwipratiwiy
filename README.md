@@ -3,14 +3,12 @@
 <h1 align="center">Hi, I'm Dwi 👋</h1>
 
 <h3 align="center">
-Software Developer | Web Development | Machine Learning
+Software Developer | Web Development | Machine Learning. Kendari, Indonesia
 </h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=dwipratiwiy&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
-
-<p align="center"><strong>Software Developer</strong> · Kendari, Indonesia</p>
 
 I'm Dwi Pratiwi Aprilya Wahid, an Informatics Engineering graduate
 from Halu Oleo University based in Kendari, Indonesia.
