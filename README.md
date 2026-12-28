@@ -2,13 +2,31 @@
 
 <h1 align="center">Hi, I'm Dwi 👋</h1>
 
+<h3 align="center">
+Software Developer | Web Development | Machine Learning
+</h3>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=dwipratiwiy&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
+</p>
+
 <p align="center"><strong>Software Developer</strong> · Kendari, Indonesia</p>
 
-I'm **Dwi Pratiwi Aprilya Wahid**, an Informatics Engineering graduate from Halu Oleo University. I build web applications and RESTful APIs, mostly with Laravel and FastAPI.
+I'm Dwi Pratiwi Aprilya Wahid, an Informatics Engineering graduate
+from Halu Oleo University based in Kendari, Indonesia.
 
-At Statistics Indonesia (BPS), I independently built and deployed two web apps for 45 employees and 15 interns. One detail I enjoyed building was a GPS check-in feature that lets admins move the attendance zone when interns attend off-site training.
+I enjoy building web applications, developing RESTful APIs, and
+exploring how machine learning can solve real-world problems.
 
-I also explored machine learning at Bangkit Academy, where I led a team of six building a food recognition app.
+I independently developed and deployed two web applications at
+Statistics Indonesia (BPS), supporting 45 employees and 15 internship
+participants.
+
+- 🎓 Informatics Engineering — Halu Oleo University (GPA: 3.99/4.00)
+- 💼 Computer Systems Assistant Intern at Statistics Indonesia (BPS)
+- 🤖 Machine Learning Cohort at Bangkit Academy 2024
+- 🌱 Currently learning software architecture and backend development
+- 💡 Interested in full-stack development and applied machine learning
 
 ## Tech Stack
 
